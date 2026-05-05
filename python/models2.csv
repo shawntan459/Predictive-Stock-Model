@@ -1,0 +1,7 @@
+Model,Parameter,Value
+model_Consumer_Discretionary,Intercept,2.259835359437602
+model_Consumer_Discretionary,EPS_1Q_Ago,0.006674922959567192
+model_Consumer_Discretionary,Net_Income_1Q_Ago,-6.582747028519598e-10
+model_Consumer_Discretionary,EBITDA_1Q_Ago,4.009122365203371e-09
+model_Consumer_Discretionary,50DMA_NextQ,0.5023484893596839
+model_Consumer_Discretionary,200DMA_NextQ,0.49430010564553084
